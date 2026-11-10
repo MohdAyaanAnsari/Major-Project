@@ -113,7 +113,8 @@ function LoginPage() {
             </div>
 
             <button
-              type="submit"
+              // type="submit"
+              onClick={ ()=> navigate({to: "/app/dashboard"})}
               disabled={loading}
               className="w-full mt-10 py-5 bg-linear-to-r from-[#A855F7] to-[#4B3774] text-white rounded-2xl font-black uppercase tracking-[0.2em] text-xs shadow-xl shadow-[#A855F7]/20 hover:scale-[1.01] active:scale-95 transition-all flex items-center justify-center gap-3 group cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
             >

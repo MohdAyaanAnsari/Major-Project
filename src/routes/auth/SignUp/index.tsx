@@ -146,7 +146,7 @@ function SignUpPage() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-[#3A2A5E] text-white font-sans flex items-center justify-center p-4 lg:p-8 relative overflow-hidden">
+    <div className="min-h-screen bg-[#120325] text-white font-sans flex items-center justify-center p-4 lg:p-8 relative overflow-hidden">
       {/* ERROR POPUP */}
       {popup.type === "error" && (
         <div className="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-black/60 backdrop-blur-md animate-in fade-in duration-300">

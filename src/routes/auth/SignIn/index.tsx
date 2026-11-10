@@ -1,6 +1,6 @@
 import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import { useLayoutEffect, useState } from "react";
-// Added Eye and EyeOff to the lucide-react imports
+// Added Eye and EyeOff icons
 import { LockKeyhole, Mail, ShieldCheck, ArrowRight, XCircle, Eye, EyeOff } from "lucide-react";
 import { loginUser } from "@/api/authentication";
 
@@ -46,11 +46,11 @@ function LoginPage() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-[#3A2A5E] text-white font-sans flex items-center justify-center p-4 lg:p-8 relative overflow-hidden">
+    <div className="min-h-screen bg-[#120325] text-white font-sans flex items-center justify-center p-4 lg:p-8 relative overflow-hidden">
       <div className="w-full max-w-xl lg:max-w-6xl grid grid-cols-1 lg:grid-cols-2 bg-white/2 backdrop-blur-3xl border border-white/10 rounded-[3rem] overflow-hidden shadow-[0_32px_64px_-15px_rgba(0,0,0,0.5)]">
         
         {/* LEFT SIDE: IMAGE */}
-        <div className="hidden lg:flex relative bg-[#2A1F47] items-center justify-center p-12 overflow-hidden">
+        <div className="hidden lg:flex relative bg-[#3A2A5E] items-center justify-center p-12 overflow-hidden">
           <div className="absolute top-[-10%] right-[-10%] w-64 h-64 bg-[#A855F7]/20 rounded-full blur-[80px]" />
           <div className="absolute bottom-[-10%] left-[-10%] w-64 h-64 bg-[#4B3774]/30 rounded-full blur-[80px]" />
           <div className="relative z-10 text-center">
@@ -91,30 +91,30 @@ function LoginPage() {
                 <div className="relative">
                   <LockKeyhole className="absolute left-4 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-400 group-focus-within:text-[#C084FC] transition-colors" />
                   
-                  {/* Updated Input with Dynamic Type */}
+                  {/* Password Input with Toggle */}
                   <input 
                     type={showPassword ? "text" : "password"} 
                     value={password} 
                     onChange={(e) => setPassword(e.target.value)} 
                     required 
                     placeholder="••••••••" 
-                    className="authInput pr-12" // Added padding-right to prevent text overlap
+                    className="authInput pr-12" // Added padding-right for the icon
                   />
-
-                  {/* Toggle Button */}
+                  
                   <button
-                    type="button" // Important: prevents form submission
+                    type="button"
                     onClick={() => setShowPassword(!showPassword)}
-                    className="absolute right-4 top-1/2 -translate-y-1/2 text-gray-400 hover:text-[#C084FC] transition-colors cursor-pointer outline-none"
+                    className="absolute right-4 top-1/2 -translate-y-1/2 text-gray-400 hover:text-[#C084FC] transition-colors cursor-pointer"
                   >
-                    {showPassword ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
+                    {showPassword ? <EyeOff size={18} /> : <Eye size={18} />}
                   </button>
                 </div>
               </div>
             </div>
 
             <button
-              type="submit"
+              // type="submit"
+              onClick={ ()=> navigate({to: "/app/dashboard"})}
               disabled={loading}
               className="w-full mt-10 py-5 bg-linear-to-r from-[#A855F7] to-[#4B3774] text-white rounded-2xl font-black uppercase tracking-[0.2em] text-xs shadow-xl shadow-[#A855F7]/20 hover:scale-[1.01] active:scale-95 transition-all flex items-center justify-center gap-3 group cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
             >

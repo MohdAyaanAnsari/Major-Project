@@ -5,19 +5,19 @@ const steps = [
     id: 1,
     title: "Select Your Amount.",
     description: "Choose an amount you want to save.",
-    img: "/howitworks_screen1_bw.avif",
+    img: "/howitworks_screen1_bw.png",
   },
   {
     id: 2,
     title: "Choose Savings Option.",
     description: "Select Daily, Weekly, or Monthly Savings.",
-    img: "/howitworks_screen2_bw.avif",
+    img: "/howitworks_screen2_bw.png",
   },
   {
     id: 3,
     title: "Enjoy Savings in 24K Gold!",
     description: "Watch your savings grow safely in your Gold Locker!",
-    img: "/howitworks_screen3_bw.avif",
+    img: "/howitworks_screen3_bw.png",
   },
 ];
 
@@ -25,7 +25,7 @@ export default function SavingsSteps() {
   return (
     <section className="py-6 md:py-12 overflow-hidden">
       <div className="px-4 py-4 md:p-10 mb-2 md:mb-6 text-center">
-        <h1 className="text-white mx-2 font-serif font-bold text-2xl sm:text-3xl md:text-5xl leading-tight">
+        <h1 className="text-white mx-2 font-sans font-bold text-xl sm:text-2xl md:text-4xl leading-tight">
           Savings Made Simple in 3 Steps!
         </h1>
       </div>

@@ -193,7 +193,9 @@ function PortfolioPage() {
             type={`Gold ${selectedPurity}`}
             variant="gold"
             // totalValue={currentGold.totalValue.toLocaleString()}
+            totalValue={"50,000"}
             // weight={`${currentGold.holdingsGram.toFixed(4)} g`}
+            weight={`${370} g`}
             // liveRate={currentGold.liveRate.toLocaleString()}
             // stats={currentGold[goldStatsKey]}
             isExpandable

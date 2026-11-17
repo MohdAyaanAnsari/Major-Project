@@ -53,7 +53,7 @@ export const NomineeSection = () => {
       trigger: "Add a Nominee",
       type: "modal",
       action: () => navigate({ to: "/app/forms/add-nominee" }),
-      bgClass: "from-[#4B3774] to-[#3A2A5E] shadow-[#4B3774]/20",
+      bgClass: "from-purple-600 to-indigo-600",
     },
     {
       id: 2,
@@ -63,7 +63,7 @@ export const NomineeSection = () => {
       trigger: "KYCVerify" as view,
       type: "page",
       action: () => navigate({ to: "/app/forms/verify-kyc" }),
-      bgClass: "from-[#4B3774] to-[#3A2A5E] shadow-[#4B3774]/20",
+      bgClass: "from-emerald-500 to-teal-600",
       isKyc: kycData?.kyc?.status === "pending" ? true : false,
     },
   ];

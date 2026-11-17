@@ -7,12 +7,12 @@ export const ForYouSection = () => {
     {
       img: "/daily.png",
       title: "Daily Savings",
-      action: () => navigate({ to: "/app/saving/daily-saving" }),
+      action: () => navigate({ to: "/app/saving/gold" }),
     },
     {
       img: "/instant.png",
       title: "Instant Savings",
-      action: () => navigate({ to: "/app/saving/instant-saving" }),
+      action: () => navigate({ to: "/app/saving/silver" }),
     },
     {
       img: "/spin.png",
